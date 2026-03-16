@@ -1,11 +1,7 @@
 {
     "python.defaultInterpreterPath": "c:\\Users\\amaan\\word2vec\\.venv\\Scripts\\python.exe",
-    "python.analysis.extraPaths": [
-        "c:\\Users\\amaan\\word2vec"
-    ],
-    "python.autoComplete.extraPaths": [
-        "c:\\Users\\amaan\\word2vec"
-    ],
+    "python.analysis.extraPaths": [],
+    "python.autoComplete.extraPaths": [],
     "python.languageServer": "Pylance",
     "python.analysis.diagnosticMode": "workspace"
 }
